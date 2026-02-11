@@ -1,0 +1,153 @@
+/* text.css */
+* {
+    box-sizing: border-box;
+    font-family: "Microsoft JhengHei", "Comic Sans MS", cursive, sans-serif;
+}
+
+body {
+    background-color: #fff0f5; /* 淺粉色背景 */
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Header 導覽列 */
+header {
+    background-color: #ffffff;
+    width: 85%;
+    height: 120px;
+    border-radius: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 4px 15px rgba(255, 182, 193, 0.5);
+    margin-bottom: 30px;
+    border: 3px solid #ffb6c1; /* 粉紅邊框 */
+}
+
+header h1 {
+    margin: 0;
+    color: #ff69b4;
+    font-size: 28px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    padding: 0;
+    margin-top: 10px;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #555;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff69b4;
+    text-decoration: underline;
+}
+
+/* 主要容器 */
+.container {
+    display: flex;
+    width: 85%;
+    gap: 30px;
+}
+
+/* 側邊欄 */
+aside {
+    background-color: #ffffff;
+    width: 280px;
+    padding: 40px 20px;
+    border-radius: 50px;
+    box-shadow: 0px 4px 15px rgba(255, 182, 193, 0.5);
+    text-align: center;
+    flex-shrink: 0;
+    border: 2px solid #add8e6; /* 天藍色邊框 */
+}
+
+.profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid #ffb6c1;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.info-text {
+    text-align: left;
+    line-height: 2;
+    color: #444;
+    font-weight: bold;
+}
+
+/* 主內容區 */
+main {
+    background-color: #ffffff;
+    flex-grow: 1;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0px 4px 15px rgba(255, 182, 193, 0.5);
+    min-height: 600px;
+    border: 2px solid #ffb6c1;
+}
+
+main h2 {
+    border-bottom: 3px dashed #ffb6c1;
+    padding-bottom: 10px;
+    color: #ff69b4;
+}
+
+.text-block {
+    line-height: 1.8;
+    color: #666;
+    font-size: 1.1em;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    border-radius: 20px;
+    border: 2px solid #add8e6;
+}
+
+input, textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    border: 2px solid #ffb6c1;
+    border-radius: 15px;
+    outline: none;
+}
+
+button {
+    padding: 12px 30px;
+    background: #ffb6c1;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff69b4;
+}
